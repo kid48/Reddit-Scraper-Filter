@@ -1,0 +1,152 @@
+[
+  {
+    "id": "1oxti4v",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Image/video post without useful TTRPG explanation or advice."
+  },
+  {
+    "id": "1p1hwu4",
+    "keep": false,
+    "tag": "news",
+    "reason": "News about related media (anime music), not the TTRPG itself."
+  },
+  {
+    "id": "1p2ramr",
+    "keep": true,
+    "tag": "idea",
+    "reason": "Interesting scenario discussion/prompt for World of Darkness settings."
+  },
+  {
+    "id": "1oy51fx",
+    "keep": true,
+    "tag": "idea",
+    "reason": "Creative homebrew concept/lore for a campaign."
+  },
+  {
+    "id": "1oxsbdj",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Nostalgia/appreciation post, no specific advice or tools provided."
+  },
+  {
+    "id": "1oylmmh",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Pure map post without mechanics or advice."
+  },
+  {
+    "id": "1p0mcqu",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Character concept showcase without broader utility or mechanics."
+  },
+  {
+    "id": "1p0cxei",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Pure map post."
+  },
+  {
+    "id": "1ozn2s7",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Pure map post."
+  },
+  {
+    "id": "1p1d1h2",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Pure map post."
+  },
+  {
+    "id": "1oxuugl",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Showcase of physical game room, not TTRPG content."
+  },
+  {
+    "id": "1p04uv4",
+    "keep": true,
+    "tag": "news",
+    "reason": "Significant industry news about a veteran developer."
+  },
+  {
+    "id": "1oynziu",
+    "keep": true,
+    "tag": "promo",
+    "reason": "Update on a useful tool for Alien RPG masters."
+  },
+  {
+    "id": "1p2cwq4",
+    "keep": true,
+    "tag": "advice",
+    "reason": "Useful worldbuilding advice and historical context for D&D economy."
+  },
+  {
+    "id": "1oza6id",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Pure map post."
+  },
+  {
+    "id": "1ozlfj3",
+    "keep": false,
+    "tag": "advice",
+    "reason": "Question about art attribution, not providing content."
+  },
+  {
+    "id": "1oy2t4i",
+    "keep": false,
+    "tag": "advice",
+    "reason": "Request for recommendations, not providing content directly."
+  },
+  {
+    "id": "1p10f1t",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Character showcase without broader application."
+  },
+  {
+    "id": "1p29yfp",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Cosplay/photography showcase."
+  },
+  {
+    "id": "1ozb55k",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Showcase without context or explanation."
+  },
+  {
+    "id": "1ozte40",
+    "keep": true,
+    "tag": "advice",
+    "reason": "Sharing DM experience and advice on high-level play."
+  },
+  {
+    "id": "1p1sak6",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Pure art post."
+  },
+  {
+    "id": "1oxnlii",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Showcase/Haul post without useful content."
+  },
+  {
+    "id": "1ozo7s0",
+    "keep": true,
+    "tag": "idea",
+    "reason": "Sharing a successful homebrew mechanic/approach for player-created spells."
+  },
+  {
+    "id": "1oycvyo",
+    "keep": false,
+    "tag": "showcase",
+    "reason": "Meme/Image without useful content."
+  }
+]
